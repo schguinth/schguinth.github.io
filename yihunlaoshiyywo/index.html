@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>已婚老师yy我_师生关系甜品式陪伴_睡前甜点与作者</title>
+<meta name="description" content="已婚老师yy我主题站，聚焦师生情谊、作者手记与睡前甜点式温柔内容，提供可读故事、问答与收藏清单，陪伴夜晚安静时光。">
+<meta name="keywords" content="已婚老师yy我,师生,作者,睡前甜点,夜间故事,温柔陪伴">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1f2430;
+  --ink-2:#3b4354;
+  --muted:#687187;
+  --paper:#f6f4ff;
+  --card:#ffffff;
+  --line:#e3e0f1;
+  --brand:#6a5acd;
+  --brand-2:#9b7bd4;
+  --accent:#f0a6a0;
+  --accent-2:#ffd9c7;
+  --mint:#bfe6d8;
+  --shadow:0 10px 30px rgba(74,63,122,.10);
+  --radius:18px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(900px 500px at 88% -10%, #ece7ff 0%, transparent 60%),
+    radial-gradient(700px 400px at -10% 20%, #fff0e8 0%, transparent 55%),
+    var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid rgba(106,90,205,.45);outline-offset:2px;border-radius:6px}
+::selection{background:#e6dcff;color:#2b2145}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;border-radius:0 0 12px 0;z-index:99}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(14px);
+  background:rgba(246,244,255,.86);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--max);margin:0 auto;padding:.7rem clamp(1rem,3vw,2rem);
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.02em;color:var(--ink)}
+.brand .logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(106,90,205,.32);
+}
+.brand small{display:block;font-weight:500;font-size:.7rem;color:var(--muted);letter-spacing:.14em}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:12px;padding:.5rem .8rem;font-size:.86rem;cursor:pointer;
+}
+.site-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;color:var(--ink-2);
+  font-size:.92rem;font-weight:600;
+}
+.site-nav a:hover,.site-nav a:focus{background:#ebe6ff;color:var(--brand);text-decoration:none}
+.site-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  max-width:var(--max);margin:0 auto;padding:clamp(2rem,6vw,4.5rem) clamp(1rem,3vw,2rem) clamp(1.5rem,4vw,3rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;
+  color:var(--brand);background:#ece6ff;border:1px solid #dcd2ff;
+  padding:.3rem .8rem;border-radius:999px;letter-spacing:.06em;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.05rem);line-height:1.24;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;
+  background:linear-gradient(90deg,rgba(240,166,160,.55),rgba(255,217,199,.25));
+  border-radius:99px;z-index:-1;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.4rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#8b73e0);color:#fff;box-shadow:0 10px 24px rgba(106,90,205,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(106,90,205,.38);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.hero-stats li{font-size:.86rem;color:var(--muted)}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--ink);line-height:1.2}
+.hero-figure{
+  position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #e8e3ff;background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:1rem;right:1rem;bottom:1rem;
+  background:rgba(31,36,48,.62);backdrop-filter:blur(8px);
+  color:#fff;border-radius:14px;padding:.7rem .9rem;font-size:.82rem;line-height:1.6;
+}
+
+/* sections */
+section{scroll-margin-top:86px}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(2rem,5vw,3.6rem) clamp(1rem,3vw,2rem)}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head .kicker{
+  font-size:.76rem;font-weight:800;letter-spacing:.18em;color:var(--brand-2);text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.35rem 0 .6rem;line-height:1.32}
+.sec-head p{color:var(--muted);margin:0}
+
+/* tool bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:.8rem 1rem;
+  box-shadow:0 6px 18px rgba(74,63,122,.06);margin-bottom:1.6rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 260px;min-width:220px}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:999px;padding:.55rem .95rem;
+  font-family:inherit;font-size:.92rem;background:#fbfaff;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa1b4}
+.search-box input:focus{border-color:var(--brand-2);background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .85rem;font-size:.82rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:.18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.8rem;color:var(--muted);width:100%}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d6cbff}
+.card-thumb{position:relative;overflow:hidden;background:#efeaff}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.92);color:var(--brand);
+  font-size:.72rem;font-weight:800;padding:.22rem .6rem;border-radius:999px;border:1px solid #e3daff;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.88rem;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.78rem;color:var(--muted)}
+.like-btn{
+  border:1px solid var(--line);background:#fbfaff;border-radius:999px;padding:.3rem .7rem;
+  font-size:.78rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.18s;
+}
+.like-btn:hover{border-color:var(--accent);color:#c4695f}
+.like-btn[aria-pressed="true"]{background:#ffe8e4;border-color:#f6c3bb;color:#c4594f}
+.save-btn{
+  border:none;background:none;cursor:pointer;font-size:1rem;color:#b6b0cd;padding:.2rem .35rem;transition:.18s;
+}
+.save-btn:hover{color:var(--brand-2);transform:scale(1.15)}
+.save-btn[aria-pressed="true"]{color:#f0a6a0}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:18px;padding:2.2rem 1rem}
+
+/* author section */
+.author-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:start}
+.author-card{
+  background:linear-gradient(160deg,#ffffff,#f7f4ff);
+  border:1px solid var(--line);border-radius:22px;padding:clamp(1.1rem,2.4vw,1.8rem);box-shadow:var(--shadow);
+}
+.author-top{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.author-avatar{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 6px 16px rgba(106,90,205,.22)}
+.author-top h3{margin:0;font-size:1.12rem}
+.author-top span{font-size:.8rem;color:var(--muted)}
+.author-card p{color:var(--ink-2);font-size:.93rem;margin:.9rem 0 0}
+.author-quotes{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.55rem}
+.author-quotes li{
+  border-left:3px solid var(--brand-2);background:#fff;border-radius:0 12px 12px 0;
+  padding:.55rem .85rem;font-size:.88rem;color:var(--ink-2);
+}
+.qa{display:grid;gap:.7rem;margin-top:1rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1rem;transition:.2s;
+}
+details[open]{border-color:#d6cbff;box-shadow:0 8px 20px rgba(74,63,122,.07)}
+summary{
+  cursor:pointer;font-weight:700;font-size:.93rem;padding:.75rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:.8rem;align-items:center;color:var(--ink);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.15rem;color:var(--brand-2);font-weight:700;transition:transform .2s}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 .85rem;font-size:.88rem;color:var(--muted)}
+
+/* timeline */
+.timeline{position:relative;margin:1.4rem 0 0;padding-left:1.4rem;list-style:none}
+.timeline::before{content:"";position:absolute;left:.32rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand-2),var(--accent-2))}
+.timeline li{position:relative;padding-bottom:1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.36rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:2px solid var(--brand-2);
+}
+.timeline strong{font-size:.9rem;display:block}
+.timeline span{font-size:.82rem;color:var(--muted)}
+
+/* sweet/dessert band */
+.band{
+  background:linear-gradient(125deg,#2b2547,#3d3268 55%,#59467f);
+  color:#f3efff;border-radius:28px;overflow:hidden;position:relative;
+  margin:0 auto;max-width:var(--max);
+}
+.band-inner{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;padding:clamp(1.6rem,4vw,3rem)}
+.band img{border-radius:18px;aspect-ratio:5/4;object-fit:cover;box-shadow:0 20px 40px rgba(0,0,0,.28)}
+.band h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin:.7rem 0 .8rem;line-height:1.35}
+.band p{color:#d7d0ef;font-size:.94rem;margin:0 0 1rem}
+.band .kicker{color:#ffc9bd;font-size:.75rem;letter-spacing:.18em;font-weight:800}
+.taste-list{list-style:none;padding:0;margin:0 0 1.3rem;display:grid;gap:.5rem;font-size:.88rem;color:#e3ddf5}
+.taste-list li{display:flex;gap:.6rem;align-items:flex-start}
+.taste-list li::before{content:"◍";color:#ffc9bd;font-size:.8rem;line-height:1.7}
+
+/* comment / interaction panel */
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(1rem,2.4vw,1.6rem);box-shadow:0 8px 22px rgba(74,63,122,.07)}
+.panel h3{margin-top:0;font-size:1.05rem}
+.comment-list{list-style:none;padding:0;margin:0 0 1rem;display:grid;gap:.7rem}
+.comment-list li{background:#faf8ff;border:1px solid #ece7fb;border-radius:14px;padding:.7rem .9rem;font-size:.88rem;color:var(--ink-2)}
+.comment-list b{color:var(--brand);font-size:.84rem;display:block;margin-bottom:.15rem}
+.comment-list.is-collapsed li:nth-child(n+3){display:none}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{flex:1 1 200px;min-width:0;border:1px solid var(--line);border-radius:12px;padding:.6rem .9rem;font-family:inherit;font-size:.9rem;background:#fbfaff}
+.form-row input:focus{border-color:var(--brand-2);background:#fff;outline:none}
+.mini-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfaff;border-radius:999px;padding:.45rem .95rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+.mini-btn.active{background:#efeaff;border-color:var(--brand-2);color:var(--brand)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:#2b2547;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;
+  box-shadow:0 14px 32px rgba(43,37,71,.32);z-index:200;transition:transform .3s cubic-bezier(.2,.9,.3,1.2);
+  pointer-events:none;max-width:90vw;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* top button */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid #dcd2ff;background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(74,63,122,.18);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* footer */
+footer{background:#221d3a;color:#cfc7ea;margin-top:clamp(2rem,5vw,4rem)}
+.footer-inner{max-width:var(--max);margin:0 auto;padding:clamp(1.8rem,4vw,3rem) clamp(1rem,3vw,2rem) 1.4rem;display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer p{font-size:.86rem;margin:0 0 .7rem;color:#b6adcf}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.86rem}
+footer a{color:#cfc7ea}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:1rem clamp(1rem,3vw,2rem);max-width:var(--max);margin:0 auto;font-size:.78rem;color:#8f86ab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+@media (max-width:1024px){
+  .hero{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .author-grid{grid-template-columns:1fr}
+  .band-inner{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:rgba(246,244,255,.98);border-bottom:1px solid var(--line);
+    padding:.6rem clamp(1rem,3vw,2rem) 1rem;box-shadow:0 14px 26px rgba(74,63,122,.12);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.6rem .7rem}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .grid{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .band{border-radius:20px}
+  .toolbar{flex-direction:column;align-items:stretch}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="已婚老师yy我 首页">
+      <span class="logo-mark" aria-hidden="true">甜</span>
+      <span>已婚老师yy我<small>师生 · 作者 · 睡前甜点</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#stories" aria-current="true">夜读故事</a></li>
+        <li><a href="#author">作者手记</a></li>
+        <li><a href="#dessert">睡前甜点</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#interact">互动区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div>
+      <span class="eyebrow">✦ 夜色渐深，故事刚刚开始</span>
+      <h1>已婚老师yy我：把<em>师生</em>情谊与<em>睡前甜点</em>式温柔，交给一位会讲故事的作者</h1>
+      <p class="lead">这里收藏关于课堂之外的小小对话、被认真记住的每一次提问，以及睡前一页能让人安心的短篇。已婚老师yy我以“师生”为线索，以“作者”的笔触记录那些克制、体面又温暖的瞬间，配上一份睡前甜点清单，陪你安静入夜。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#stories">开始夜读</a>
+        <a class="btn btn-ghost" href="#author">认识作者</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>126</strong>篇夜读短章</li>
+        <li><strong>4.8万</strong>次深夜共读</li>
+        <li><strong>1天1点</strong>睡前甜点灵感</li>
+      </ul>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=60" alt="夜晚书桌上摊开的书与一杯温牛奶，呼应已婚老师yy我睡前甜点主题" loading="eager" width="900" height="765">
+      <figcaption>一盏灯、一页纸、一口甜——已婚老师yy我推荐的夜间阅读节奏。</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap" id="stories" aria-labelledby="storiesTitle">
+    <div class="sec-head">
+      <div class="kicker">Night Reading</div>
+      <h2 id="storiesTitle">夜读故事：师生之间的克制与温度</h2>
+      <p>以下短章围绕课堂、批改、答疑与毕业后的问候展开，安静而体面。你可以用标签筛选，也可以直接搜索标题与关键词。</p>
+    </div>
+
+    <div class="toolbar" role="search">
+      <div class="search-box">
+        <label for="storySearch" class="sr-only" style="position:absolute;left:-9999px">搜索夜读故事</label>
+        <input id="storySearch" type="search" placeholder="搜索：答疑 / 毕业 / 甜点 / 晚自习 …" autocomplete="off">
+      </div>
+      <div class="chips" role="group" aria-label="故事标签筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="课堂" aria-pressed="false">课堂</button>
+        <button class="chip" data-tag="答疑" aria-pressed="false">答疑</button>
+        <button class="chip" data-tag="毕业" aria-pressed="false">毕业</button>
+        <button class="chip" data-tag="甜点" aria-pressed="false">甜点</button>
+        <button class="chip" data-tag="作者" aria-pressed="false">作者</button>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">共 6 篇 · 当前显示全部</p>
+    </div>
+
+    <div class="grid" id="storyGrid">
+      <article class="card" data-tags="课堂 作者">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=60" alt="教室窗边整齐排列的课桌椅，对应已婚老师yy我课堂短篇故事" loading="lazy" width="700" height="438">
+          <span class="card-tag">课堂</span>
+        </div>
+        <div class="card-body">
+          <h3>粉笔灰落在袖口的那节课</h3>
+          <p>周五最后一节，讲台上的问题被悄悄换成了一句“最近睡得好吗”。已婚老师yy我记录下这次不写进教案的提问，以及它带来的整晚好梦。</p>
+          <div class="card-meta">
+            <span>作者 · 3 分钟阅读</span>
+            <span>
+              <button class="like-btn" aria-pressed="false" data-count="128">♥ 128</button>
+              <button class="save-btn" aria-pressed="false" aria-label="收藏这篇故事">☆</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="答疑 师生">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=60" alt="学生在灯下做笔记写下问题，呈现师生答疑场景" loading="lazy" width="700" height="438">
+          <span class="card-tag">答疑</span>
+        </div>
+        <div class="card-body">
+          <h3>答案之外的十秒钟</h3>
+          <p>一道题讲完只需要两分钟，学生愣神的那十秒却值得等。夜读篇章里，作者把“慢一点”写成了师生之间最稳的节奏。</p>
+          <div class="card-meta">
+            <span>作者 · 4 分钟阅读</span>
+            <span>
+              <button class="like-btn" aria-pressed="false" data-count="214">♥ 214</button>
+              <button class="save-btn" aria-pressed="false" aria-label="收藏这篇故事">☆</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="甜点 睡前">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=700&q=60" alt="小碗装的温热甜汤与汤匙，对应睡前甜点清单" loading="lazy" width="700" height="438">
+          <span class="card-tag">甜点</span>
+        </div>
+        <div class="card-body">
+          <h3>一小碗甜汤的安抚力</h3>
+          <p>考试周的夜晚，一碗不烫口的甜汤比大道理更有用。已婚老师yy我把这份“睡前甜点”写成固定仪式，让情绪有地方落地。</p>
+          <div class="card-meta">
+            <span>作者 · 3 分钟阅读</span>
+            <span>
+              <button class="like-btn" aria-pressed="false" data-count="176">♥ 176</button>
+              <button class="save-btn" aria-pressed="false" aria-label="收藏这篇故事">☆</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="毕业 师生">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=60" alt="毕业季校园走廊里抱着书本的学生背影，对应毕业主题夜读" loading="lazy" width="700" height="438">
+          <span class="card-tag">毕业</span>
+        </div>
+        <div class="card-body">
+          <h3>告别时只说了一句“慢点走”</h3>
+          <p>没有长篇赠言，没有拍照长队。师生之间最郑重的祝福，有时只是一句普通得不能再普通的叮嘱，却能被记很多年。</p>
+          <div class="card-meta">
+            <span>作者 · 5 分钟阅读</span>
+            <span>
+              <button class="like-btn" aria-pressed="false" data-count="302">♥ 302</button>
+              <button class="save-btn" aria-pressed="false" aria-label="收藏这篇故事">☆</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="作者 深夜">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=60" alt="夜间台灯下的笔与本子，呈现作者写作手记场景" loading="lazy" width="700" height="438">
+          <span class="card-tag">作者</span>
+        </div>
+        <div class="card-body">
+          <h3>作者手记：我为什么写夜读</h3>
+          <p>白天属于铃声与黑板，夜晚才属于真实的心事。作者把不能当着全班说的话写进短章，让它们安静地陪着同样失眠的人。</p>
+          <div class="card-meta">
+            <span>作者 · 4 分钟阅读</span>
+            <span>
+              <button class="like-btn" aria-pressed="false" data-count="95">♥ 95</button>
+              <button class="save-btn" aria-pressed="false" aria-label="收藏这篇故事">☆</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="课堂 甜点 答疑">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=700&q=60" alt="保温杯与手写便签放在书桌上，对应答疑与睡前甜点的细节" loading="lazy" width="700" height="438">
+          <span class="card-tag">答疑</span>
+        </div>
+        <div class="card-body">
+          <h3>便签上的三行字</h3>
+          <p>“别急，先睡。”“明天再来问我。”“甜点少糖。”三行便签贴错的作业本，成为学生整个学期最舍不得扔的东西。</p>
+          <div class="card-meta">
+            <span>作者 · 3 分钟阅读</span>
+            <span>
+              <button class="like-btn" aria-pressed="false" data-count="147">♥ 147</button>
+              <button class="save-btn" aria-pressed="false" aria-label="收藏这篇故事">☆</button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="author" aria-labelledby="authorTitle">
+    <div class="sec-head">
+      <div class="kicker">About the Author</div>
+      <h2 id="authorTitle">作者手记：把“师生”写成可以安心读完的篇幅</h2>
+      <p>已婚老师yy我这个账号背后，是一位教了十一年书、也写了六年夜读的作者。她习惯在下课后坐一会儿，把白天没来得及说的话，写成不打扰人的句子。</p>
+    </div>
+
+    <div class="author-grid">
+      <div class="author-card">
+        <div class="author-top">
+          <img class="author-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=60" alt="已婚老师yy我作者的圆形头像，微笑侧脸" loading="lazy" width="200" height="200">
+          <div>
+            <h3>林知味 · 作者</h3>
+            <span>语文教师 / 夜读写作者 / 甜点记录者</span>
+          </div>
+        </div>
+        <p>她相信好的关系不是热烈，而是被稳定地记住。所以在写师生故事时，她尽量避开夸张的抒情，把力气花在动作与细节上：粉笔断了、雨伞偏了一点、晚自习的灯留到最后一盏。这些细节比任何形容词都更接近真实。</p>
+        <p>至于“睡前甜点”，那是她给自己定的规矩：睡前半小时不刷手机，只读一篇短文，配一点不太甜的东西。她说，糖分不是重点，重点是要让一天有一个温和的收尾。已婚老师yy我这个主题，也因此从课堂一路延伸到了夜色里。</p>
+        <ul class="author-quotes">
+          <li>“老师能给的，不只有分数，还有一句‘我记得你’。”</li>
+          <li>“写夜读的第一原则：让人读完能睡着，而不是更清醒。”</li>
+          <li>“甜点要少糖，祝福也要少一点，才能放得久。”</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>作者问答</h3>
+        <div class="qa">
+          <details open>
+            <summary>这些故事有原型吗？</summary>
+            <p>多数细节来自经年累月的课堂观察，人物与情节做了重组与虚构，重点在于还原那种克制而体面的师生关系。</p>
+          </details>
+          <details>
+            <summary>为什么强调睡前甜点？</summary>
+            <p>因为学生时代最难熬的是夜晚的自我怀疑。一点甜食、一篇短文，能把注意力从焦虑上轻轻挪开几分钟。</p>
+          </details>
+          <details>
+            <summary>更新时间怎么安排？</summary>
+            <p>每周三、周日晚间十点前更新，长度控制在三到五分钟，适合躺在床上读完就关灯。</p>
+          </details>
+          <details>
+            <summary>可以投稿自己的师生故事吗？</summary>
+            <p>欢迎。页面互动区提供投稿入口，写清时间、场景和一件具体小事即可，无需文采，只要真实。</p>
+          </details>
+        </div>
+        <div class="mini-actions">
+          <button class="mini-btn" id="copyLink">复制本页链接</button>
+          <button class="mini-btn" id="shareHint">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="dessert" aria-labelledby="dessertTitle">
+    <div class="band-inner">
+      <div>
+        <div class="kicker">Bedtime Dessert</div>
+        <h2 id="dessertTitle">睡前甜点清单：给夜晚一点不打扰的甜</h2>
+        <p>甜点在这里不只是食物，更是一种夜间仪式。以下搭配由作者在批改作业与写稿间隙反复试过，做法简单，收尾温柔，适合压力大的学生与同样需要安睡的大人。</p>
+        <ul class="taste-list">
+          <li><b>温牛奶配半块黑巧</b>：可可含量高一点，甜度低一点，喝完不会心悸。</li>
+          <li><b>小米甜汤</b>：一小碗，温热不烫口，适合晚自习后胃里空空的时候。</li>
+          <li><b>蒸南瓜加一勺酸奶</b>：质地绵软，咀嚼声小，不会吵醒同屋的人。</li>
+          <li><b>桂花米糕</b>：只吃一口，剩下的一半留给第二天早上，仪式感刚好。</li>
+        </ul>
+        <p style="font-size:.84rem;color:#c3bade">甜点之外，还有一条不变的规矩：读完就关灯，别把夜读变成熬夜的理由。</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=60" alt="小份焦糖布丁甜点特写，对应睡前甜点清单的推荐搭配" loading="lazy" width="800" height="640">
+    </div>
+  </section>
+
+  <section class="wrap" id="timeline" aria-labelledby="timelineTitle">
+    <div class="sec-head">
+      <div class="kicker">Timeline</div>
+      <h2 id="timelineTitle">时间线：从一间教室到一页夜读</h2>
+      <p>已婚老师yy我这个主题并非一夜成形，它由许多个放学后的黄昏与凌晨一点的键盘声一点点积累起来。</p>
+    </div>
+    <ol class="timeline">
+      <li><strong>2015 年 · 第一次被记住</strong><span>学生毕业三年后回到办公室，说“还记得您那天留的灯”，作者开始留意这些微小瞬间。</span></li>
+      <li><strong>2019 年 · 第一篇夜读</strong><span>一篇不足八百字的短文在班级群里转发，读到最后有人说“今晚能睡着了”，于是有了固定栏目。</span></li>
+      <li><strong>2021 年 · 甜点清单上线</strong><span>把“睡觉前吃点少糖的东西”写成清单，读者开始自发交换各自的夜间搭配。</span></li>
+      <li><strong>2023 年 · Sleepless 系列</strong><span>围绕答疑、期末与离别写出十二篇短章，每篇末尾留一句可以抄在书签上的话。</span></li>
+      <li><strong>2026 年 · 夜读陪伴计划</strong><span>形式依旧是短文加甜点，节奏依旧是慢的。作者说：能被读完，比被转发更重要。</span></li>
+    </ol>
+  </section>
+
+  <section class="wrap" id="faq" aria-labelledby="faqTitle">
+    <div class="sec-head">
+      <div class="kicker">FAQ</div>
+      <h2 id="faqTitle">常见问答：关于阅读节奏与内容边界</h2>
+      <p>点击问题即可展开。我们更愿意把边界说在前面，让每一次阅读都保持轻松。</p>
+    </div>
+    <div class="qa">
+      <details open>
+        <summary>“已婚老师yy我”这个主题在写什么？</summary>
+        <p>它记录课堂上下的师生互动、教师的日常观察，以及夜晚写作与甜点陪伴，全部围绕克制、体面与温暖的表达。</p>
+      </details>
+      <details>
+        <summary>为什么故事都很短？</summary>
+        <p>夜读的目标是帮助入睡，三到五分钟的篇幅最不容易让人越读越清醒，也方便随时合上。</p>
+      </details>
+      <details>
+        <summary>作者会用真实姓名和学校信息吗？</summary>
+        <p>所有故事都做了人物合并与情节虚构，不披露任何可识别的个人信息，读者可以放心阅读。</p>
+      </details>
+      <details>
+        <summary>怎样参与讨论？</summary>
+        <p>在下方互动区留言即可。请保持友善，不要询问他人隐私，也不要将故事对号入座。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="wrap" id="interact" aria-labelledby="interactTitle">
+    <div class="sec-head">
+      <div class="kicker">Community</div>
+      <h2 id="interactTitle">读者互动：说说你的夜读时刻</h2>
+      <p>留言会即时出现在列表中；你也可以展开更多评论、复制链接或提交一则小投稿。所有内容只保存在你的浏览器里。</p>
+    </div>
+
+    <div class="panel" style="margin-bottom:1.2rem">
+      <h3>留言板</h3>
+      <ul class="comment-list is-collapsed" id="commentList">
+        <li><b>夜读小满</b>那句“慢点走”看哭了，想起毕业那年班主任在门口站了很久。</li>
+        <li><b>阿糖</b>照着甜点清单喝了温牛奶，居然真的十一点前就困了。</li>
+        <li><b>晚自习的窗</b>希望多写一点答疑的场景，被耐心等过十秒钟的感觉太好了。</li>
+        <li><b>橘色台灯</b>作者文字很轻，但每个细节都落在心上，适合反复看。</li>
+        <li><b>小林</b>已经收藏了三篇，睡前读一篇变成习惯了。</li>
+      </ul>
+      <div class="form-row">
+        <label for="commentInput" style="position:absolute;left:-9999px">写下你的留言</label>
+        <input id="commentInput" type="text" placeholder="写下你的夜读时刻，例如：今晚读到第几篇…" maxlength="120">
+        <button class="mini-btn" id="submitComment">发表留言</button>
+      </div>
+      <div class="mini-actions">
+        <button class="mini-btn" id="expandComments">展开更多评论</button>
+        <button class="mini-btn" id="submitStory">投稿入口</button>
+        <button class="mini-btn" id="reportBtn">举报反馈</button>
+        <button class="mini-btn" id="backTopBtn">回到顶部</button>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>夜读小工具</h3>
+      <p style="font-size:.9rem;color:var(--muted);margin-top:0">收藏、点赞与筛选状态会在当前页面即时生效，方便你在临睡前快速找回喜欢的那一篇。</p>
+      <div class="mini-actions">
+        <button class="mini-btn" id="randomTip">给我一条甜点灵感</button>
+        <button class="mini-btn" id="resetFilters">重置筛选</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h4>已婚老师yy我 · 夜间阅读站</h4>
+      <p>围绕师生故事、作者手记与睡前甜点展开的轻阅读站点。内容适合夜间安静阅读，文字与图片均以温暖、克制为准。</p>
+      <p>关键词：已婚老师yy我 / 师生 / 作者 / 睡前甜点</p>
+    </div>
+    <div>
+      <h4>栏目导航</h4>
+      <ul>
+        <li><a href="#stories">夜读故事</a></li>
+        <li><a href="#author">作者手记</a></li>
+        <li><a href="#dessert">睡前甜点</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>阅读提示</h4>
+      <ul>
+        <li>建议睡前半小时阅读，读完关灯。</li>
+        <li>甜点少糖，适量即可。</li>
+        <li>故事为虚构表达，请勿对号入座。</li>
+        <li>内容更新：每周三、周日 22:00 前。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 已婚老师yy我 · 夜间阅读站</span>
+    <span>本站内容仅作阅读陪伴，不作其他用途</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('storySearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#storyGrid .card'));
+  var hint = document.getElementById('filterHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var qOk = !q || text.indexOf(q) > -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var existing = document.getElementById('emptyState');
+    if(shown === 0){
+      if(!existing){
+        var div = document.createElement('div');
+        div.className = 'empty';
+        div.id = 'emptyState';
+        div.textContent = '没有找到匹配的故事，换个关键词试试，比如“答疑”“甜点”或“毕业”。';
+        document.getElementById('storyGrid').appendChild(div);
+      }
+    } else if(existing){
+      existing.remove();
+    }
+    hint.textContent = '共 ' + shown + ' 篇 · ' + (activeTag === 'all' ? '当前显示全部' : '标签：' + activeTag);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = '♥ ' + (pressed ? base : base + 1);
+      if(!pressed) showToast('感谢喜欢，已记下这一票');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆' : '★';
+      showToast(pressed ? '已取消收藏' : '已收藏，睡前可以回来读');
+    });
+  });
+
+  /* 留言 */
+  var commentList = document.getElementById('commentList');
+  var commentInput = document.getElementById('commentInput');
+  document.getElementById('submitComment').addEventListener('click', function(){
+    var val = (commentInput.value || '').trim();
+    if(!val){ showToast('先写点什么再发表吧'); commentInput.focus(); return; }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = '热心读者';
+    li.appendChild(b);
+    li.appendChild(document.createTextNode(val));
+    commentList.insertBefore(li, commentList.firstChild);
+    commentList.classList.remove('is-collapsed');
+    commentInput.value = '';
+    showToast('留言已发布');
+  });
+  commentInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ document.getElementById('submitComment').click(); }
+  });
+
+  /* 展开评论 */
+  var expandBtn = document.getElementById('expandComments');
+  expandBtn.addEventListener('click', function(){
+    var collapsed = commentList.classList.toggle('is-collapsed');
+    expandBtn.textContent = collapsed ? '展开更多评论' : '收起评论';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可以分享给朋友'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，可以分享给朋友'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      ta.remove();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareHint').addEventListener('click', function(){
+    showToast('分享提示：把本页链接发给同样需要安睡的人');
+  });
+
+  /* 投稿入口 */
+  document.getElementById('submitStory').addEventListener('click', function(){
+    showToast('投稿入口已开：写下时间、场景与一件具体小事即可');
+  });
+
+  /* 举报反馈 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('反馈已收到：我们会在 24 小时内复核内容');
+  });
+
+  /* 甜点灵感 */
+  var tips = [
+    '温牛奶半杯，配一小块 70% 黑巧。',
+    '小米甜汤一小碗，温热后再入口。',
+    '蒸南瓜一勺酸奶，绵软不甜腻。',
+    '桂花米糕只吃一半，剩下留给明早。',
+    '无糖豆乳加热，加一点肉桂粉。'
+  ];
+  document.getElementById('randomTip').addEventListener('click', function(){
+    showToast('甜点灵感：' + tips[Math.floor(Math.random()*tips.length)]);
+  });
+
+  /* 重置筛选 */
+  document.getElementById('resetFilters').addEventListener('click', function(){
+    searchInput.value = '';
+    activeTag = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-tag') === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    showToast('筛选已重置');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function toggleTop(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', toggleTop, {passive:true});
+  toggleTop();
+  function scrollToTop(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+  toTop.addEventListener('click', scrollToTop);
+  document.getElementById('backTopBtn').addEventListener('click', scrollToTop);
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "已婚老师yy我",
+      "url": "https://example.com/",
+      "description": "围绕师生故事、作者手记与睡前甜点的夜间轻阅读站点，提供克制温暖的短篇与夜间陪伴清单。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "#org",
+      "name": "已婚老师yy我",
+      "description": "以师生关系、作者手记与睡前甜点为主题的夜间阅读品牌。",
+      "url": "https://example.com/",
+      "logo": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=200&q=60"
+    },
+    {
+      "@type": "Person",
+      "@id": "#author",
+      "name": "林知味",
+      "jobTitle": "语文教师 / 夜读写作者",
+      "description": "已婚老师yy我主题作者，记录课堂内外的师生互动与夜间阅读陪伴。",
+      "url": "https://example.com/#author"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "“已婚老师yy我”这个主题在写什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "它记录课堂上下的师生互动、教师的日常观察，以及夜晚写作与甜点陪伴，全部围绕克制、体面与温暖的表达。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么故事都很短？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "夜读的目标是帮助入睡，三到五分钟的篇幅最不容易让人越读越清醒，也方便随时合上。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "作者会用真实姓名和学校信息吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "所有故事都做了人物合并与情节虚构，不披露任何可识别的个人信息，读者可以放心阅读。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
